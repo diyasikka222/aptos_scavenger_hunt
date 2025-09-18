@@ -1,0 +1,16 @@
+[package]
+name = "ScavengerHunt"
+version = "1.0.0"
+authors = []
+
+[addresses]
+scavenger_hunt = "0x939d2497a478824df256dd5d47e39ee7b9c89576d27b43852f204db11a18850c"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
